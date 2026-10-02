@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:39:23 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/01 19:28:27 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/02 16:01:54 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,29 +15,42 @@
 
 char	*ft_memcpy(void *dest, void *src, unsigned int n)
 {
-	char *cast_dest;
-	char *cast_src;
+	char			*cast_dest;
+	char			*cast_src;
+	unsigned int	i;
 
 	cast_dest = dest;
 	cast_src = src;
-	while (n--)
+	i = 0;
+	while (i < n)
 	{
-		*cast_dest++ = *cast_src++;		
+		cast_dest[i] = cast_src[i];
+		i++;
 	}
 	return (dest);
 }
 
-int	main(void)
-{
-	char dest[] = "Learningisfun"; 
-	char dest2[] = "Learningisfun";
-	
-	printf("%p\n", &dest);
-	ft_memcpy(dest + 8, dest, 10);
-	memcpy(dest2 + 8, dest2, 10);
-	printf("%p\n", &dest);
-	
-	printf("My function: %s\n", dest);
-	printf("Original function: %s\n", dest2);
-	return(0);
-}
+// void print_bytes(char *buf, int len)
+// {
+// 	int i = 0;
+// 	while (i < len)
+// 	{
+// 		printf("%d ", buf[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// }
+// int	main(void)
+// {
+// 	char dest[50] = "123456789";
+// 	char src[50] = "!\0flyaway"; 
+// 	char dest2[50] = "123456789";
+// 	char src2[50] = "!\0flyaway";
+// 	ft_memcpy(dest, src, 6);
+// 	memcpy(dest2, src2, 6);
+// 	printf("My function: %s\n", dest);
+// 	print_bytes(dest, 10);
+// 	printf("Original function: %s\n", dest2);
+// 	print_bytes(dest2, 10);
+// 	return(0);
+// }
