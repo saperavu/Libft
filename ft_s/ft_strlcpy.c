@@ -6,36 +6,74 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/02 17:29:26 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/05 13:02:01 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
 #include <stdio.h>
 
+int	ft_strlen(char *str)
+{
+	unsigned long	i;
+
+	i = 0;
+	while (str[i])
+		i++;
+	return (i);
+}
+
 unsigned int	ft_strlcpy(char *dest, char *src, unsigned int n)
 {
 	unsigned int	i;
+	unsigned int	len;
 
 	i = 0;
-	// return length of source always???
+	if (n != 0)
+		n--;
 	while (src[i] != '\0' && i < n)
 	{
 		dest[i] = src[i];
 		i++;
 	}
-	dest[i] = '\0';
-	return (dest);
+	dest[n] = '\0';
+	len = ft_strlen(src);
+	return (len);
 }
 
-int	main(void)
-{
-	char src[] = "Hello";
-	char dest[30] = "Goodbye"; 
-	char src2[] = "Hello";
-	char dest2[30] = "Goodbye";
+// void print_bytes(char *buf, int len)
+// {
+// 	int i = 0;
+// 	while (i < len)
+// 	{
+// 		printf("%d ", buf[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// }
 
-	printf("My function: %s\n", ft_strncpy(dest, src, 8));
-	printf("Original function: %s\n", strncpy(dest2, src2, 8));
-	return(0);
-}
+// void test(int size)
+// {
+//     char source[] = "0123456789abcdefgh";
+//     char dest[19] = "pppppppppppppppppp";
+//     int r;
+
+//     r = ft_strlcpy(dest, source, size);
+
+//     printf("Copied '%s' into '%s', length %d\n",
+//             source,
+//             dest,
+//             r
+//           );
+// 	print_bytes(dest, 19);
+// }
+
+// int	main(void)
+// {
+//     test(19);
+//     test(10);
+//     test(1);
+// 	test(0);
+
+//     return(0);
+// }
