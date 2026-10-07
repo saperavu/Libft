@@ -6,17 +6,18 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:49:45 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/02 16:34:11 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 16:53:37 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <string.h>
 #include <stdio.h>
 
-void	*ft_memmove(void *dest, void *src, unsigned int n)
+void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	char			*cast_dest;
-	char			*cast_src;
+	const char			*cast_src;
 	unsigned int	i;
 
 	cast_dest = dest;
@@ -41,27 +42,27 @@ void	*ft_memmove(void *dest, void *src, unsigned int n)
 	return (dest);
 }
 
-// void print_bytes(char *buf, int len)
-// {
-// 	int i = 0;
-// 	while (i < len)
-// 	{
-// 		printf("%d ", buf[i]);
-// 		i++;
-// 	}
-// 	printf("\n");
-// }
-// int	main(void)
-// {
-// 	char dest[50] = "12\034";
-// 	//char src[50] = "";
-//     char dest2[50] = "12\034";
-// 	//char src2[50] = "";
-// 	ft_memmove(dest, dest+2, 5);
-// 	memmove(dest2, dest2+2, 5);
-// 	printf("My function: %s\n", dest);
-// 	print_bytes(dest, 5);
-// 	printf("Original function: %s\n", dest2);
-// 	print_bytes(dest2, 5);
-// 	return(0);
-// }
+void print_bytes(char *buf, int len)
+{
+	int i = 0;
+	while (i < len)
+	{
+		printf("%d ", buf[i]);
+		i++;
+	}
+	printf("\n");
+}
+int	main(void)
+{
+	char dest[50] = "1234";
+	char src[50] = "1111";
+    char dest2[50] = "1234";
+	char src2[50] = "1111";
+	ft_memmove(dest, src, 0);
+	memmove(dest2, src2, 0);
+	printf("My function: %s\n", dest);
+	print_bytes(dest, 5);
+	printf("Original function: %s\n", dest2);
+	print_bytes(dest2, 5);
+	return(0);
+}

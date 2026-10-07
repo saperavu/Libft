@@ -6,14 +6,14 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/29 16:46:51 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/09/30 10:07:14 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 15:41:55 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <ctype.h>
 #include <stdio.h>
 
-int	ft_isalnum(char c)
+int	ft_isalnum(int c)
 {
 	if (c >= '0' && c <= '9')
 		return (1);

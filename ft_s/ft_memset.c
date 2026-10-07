@@ -6,15 +6,16 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 17:54:17 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/02 15:45:15 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 15:55:19 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stdio.h>
 #include <string.h>
 #include <unistd.h>
 
-void	*ft_memset(void *ptr, int c, unsigned int n)
+void	*ft_memset(void *ptr, int c, size_t n)
 {
 	unsigned char	*cast_str;
 	unsigned int	i;
@@ -29,24 +30,25 @@ void	*ft_memset(void *ptr, int c, unsigned int n)
 	return (ptr);
 }
 
-// void printArray(int arr[], int n)
-// {
-//     int i = 0;
-//     while (i < n)
-//     {
-//         printf("%i", arr[i]);
-//         i++;
-//     }
-// }
+void printArray(int arr[], int n)
+{
+    int i = 0;
+    while (i < n)
+    {
+        printf("%i", arr[i]);
+        i++;
+    }
+}
+
 // int main()
 // {
 //     // Test the strings
-//     char *c = "abc";
-//     char str_my[50] = "xxxx";
-//     char str_o[50] = "xxxx";
-//     int n = 6;
-//     ft_memset(str_my, *c, n*sizeof(str_o[0]));
-//     memset(str_o, *c, n*sizeof(str_o[0]));
+//     char c = 'X';
+//     char str_my[] = "AMS";
+//     char str_o[] = "AMS";
+//     size_t n = 3;
+//     ft_memset(str_my, c, n*sizeof(str_o[0]));
+//     memset(str_o, c, n*sizeof(str_o[0]));
 //     printf("My function: %s\n", str_my);
 //     printf("The original function: %s\n", str_o);
 //     // Tests the integers

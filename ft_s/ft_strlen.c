@@ -6,14 +6,15 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 17:19:24 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/09/30 17:31:49 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 15:28:29 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <string.h>
 #include <stdio.h>
 
-int	ft_strlen(char *str)
+size_t	ft_strlen(const char *str)
 {
 	unsigned long	i;
 
@@ -25,8 +26,8 @@ int	ft_strlen(char *str)
 
 // int	main(void)
 // {
-// 	char *str = "\0";
-// 	printf("my function: %d\n", ft_strlen(str));
-// 	printf("original function: %lu\n", strlen(str));
+// 	char *str = "pupu pupupu";
+// 	printf("my function: %zu\n", ft_strlen(str));
+// 	printf("original function: %zu\n", strlen(str));
 // 	return (0);
 // }

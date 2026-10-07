@@ -6,14 +6,14 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 10:29:41 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/09/30 10:44:22 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 15:41:17 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <ctype.h>
 #include <stdio.h>
 
-int	ft_isascii(char c)
+int	ft_isascii(int c)
 {
 	if (c < 0 || c > 127)
 		return (0);

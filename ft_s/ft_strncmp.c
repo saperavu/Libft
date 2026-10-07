@@ -6,17 +6,22 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 13:32:36 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/06 13:45:07 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 18:13:57 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stdio.h>
 #include <string.h>
 
-int	ft_strncmp(char *s1, char *s2, unsigned int n)
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	unsigned int	i;
+	unsigned char	*str1;
+	unsigned char	*str2;
+	size_t	i;
 
+	str1 = (unsigned char *)s1;
+	str2 = (unsigned char *)s2;
 	i = 0;
 	while (s1[i] != '\0' || s2[i] != '\0')
 	{

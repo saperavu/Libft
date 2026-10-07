@@ -6,17 +6,18 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:39:23 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/02 16:01:54 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 16:51:18 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <stdio.h>
 #include <string.h>
 
-char	*ft_memcpy(void *dest, void *src, unsigned int n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	char			*cast_dest;
-	char			*cast_src;
+	const char			*cast_src;
 	unsigned int	i;
 
 	cast_dest = dest;
@@ -40,6 +41,7 @@ char	*ft_memcpy(void *dest, void *src, unsigned int n)
 // 	}
 // 	printf("\n");
 // }
+
 // int	main(void)
 // {
 // 	char dest[50] = "123456789";

@@ -6,27 +6,18 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/05 16:13:15 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 17:05:47 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
 #include <bsd/string.h>
 #include <stdio.h>
 
-int	ft_strlen(char *str)
+size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 {
-	unsigned long	i;
-
-	i = 0;
-	while (str[i])
-		i++;
-	return (i);
-}
-
-unsigned int	ft_strlcpy(char *dest, char *src, unsigned int n)
-{
-	unsigned int	i;
-	unsigned int	len;
+	size_t	i;
+	size_t	len;
 
 	i = 0;
 	if (n != 0)
@@ -43,39 +34,39 @@ unsigned int	ft_strlcpy(char *dest, char *src, unsigned int n)
 	return (len);
 }
 
-// void print_bytes(char *buf, int len)
-// {
-// 	int i = 0;
-// 	while (i < len)
-// 	{
-// 		printf("%d ", buf[i]);
-// 		i++;
-// 	}
-// 	printf("\n");
-// }
+/* void print_bytes(char *buf, int len)
+{
+	int i = 0;
+	while (i < len)
+	{
+		printf("%d ", buf[i]);
+		i++;
+	}
+	printf("\n");
+}
 
-// void test(int size)
-// {
-//     char source[] = "0123456789abcdefgh";
-//     char dest[19] = "pppppppppppppppppp";
-//     int r;
+void test(int size)
+{
+    char source[] = "0123456789abcdefgh";
+    char dest[19] = "pppppppppppppppppp";
+    int r;
 
-//     r = ft_strlcpy(dest, source, size);
+    r = ft_strlcpy(dest, source, size);
 
-//     printf("Copied '%s' into '%s', length %d\n",
-//             source,
-//             dest,
-//             r
-//           );
-// 	print_bytes(dest, 19);
-// }
+    printf("Copied '%s' into '%s', length %d\n",
+            source,
+            dest,
+            r
+          );
+	print_bytes(dest, 19);
+}
 
-// int	main(void)
-// {
-//     test(19);
-//     test(10);
-//     test(1);
-// 	test(0);
+int	main(void)
+{
+    test(19);
+    test(10);
+    test(1);
+	test(0);
 
-//     return(0);
-// }
+    return(0);
+} */
