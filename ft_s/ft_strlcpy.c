@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 17:05:47 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 16:27:34 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,39 +34,39 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 	return (len);
 }
 
-/* void print_bytes(char *buf, int len)
-{
-	int i = 0;
-	while (i < len)
-	{
-		printf("%d ", buf[i]);
-		i++;
-	}
-	printf("\n");
-}
+// void print_bytes(char *buf, int len)
+// {
+// 	int i = 0;
+// 	while (i < len)
+// 	{
+// 		printf("%d ", buf[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// }
 
-void test(int size)
-{
-    char source[] = "0123456789abcdefgh";
-    char dest[19] = "pppppppppppppppppp";
-    int r;
+// void test(int size)
+// {
+//     char source[] = "0123456789abcdefgh";
+//     char dest[19] = "pppppppppppppppppp";
+//     int r;
 
-    r = ft_strlcpy(dest, source, size);
+//     r = ft_strlcpy(dest, source, size);
 
-    printf("Copied '%s' into '%s', length %d\n",
-            source,
-            dest,
-            r
-          );
-	print_bytes(dest, 19);
-}
+//     printf("Copied '%s' into '%s', length %d\n",
+//             source,
+//             dest,
+//             r
+//           );
+// 	print_bytes(dest, 19);
+// }
 
-int	main(void)
-{
-    test(19);
-    test(10);
-    test(1);
-	test(0);
+// int	main(void)
+// {
+//     test(19);
+//     test(10);
+//     test(1);
+// 	test(0);
 
-    return(0);
-} */
+//     return(0);
+// }

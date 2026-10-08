@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 17:54:17 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 15:55:19 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 16:00:59 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,15 +30,15 @@ void	*ft_memset(void *ptr, int c, size_t n)
 	return (ptr);
 }
 
-void printArray(int arr[], int n)
-{
-    int i = 0;
-    while (i < n)
-    {
-        printf("%i", arr[i]);
-        i++;
-    }
-}
+// void printArray(int arr[], int n)
+// {
+//     int i = 0;
+//     while (i < n)
+//     {
+//         printf("%i", arr[i]);
+//         i++;
+//     }
+// }
 
 // int main()
 // {

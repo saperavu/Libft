@@ -6,12 +6,11 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 16:18:21 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/06 16:47:43 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 15:35:10 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
-#include <stdlib.h>
 
 int	ft_atoi(const char *str)
 {

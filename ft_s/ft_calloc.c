@@ -6,14 +6,12 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 17:20:07 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/08 14:57:12 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 15:32:46 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 #include <stdio.h>
-#include <stddef.h>
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
