@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 14:05:15 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 18:11:20 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/07 18:26:31 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	while (i < n)
 	{
 		if (str_cast[i] == c)
-			return ((unsigned char *)str_cast+i);
+			return ((void *)str_cast+i);
 		i++;
 	}
 	return (NULL);

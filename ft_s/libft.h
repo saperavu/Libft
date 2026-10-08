@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 15:09:30 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 18:21:08 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 14:57:35 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,10 +34,10 @@ char	*ft_strrchr(const char *s, int c);
 int	ft_strncmp(const char *s1, const char *s2, size_t n);
 void	*ft_memchr(const void *s, int c, size_t n);
 int	ft_memcmp(const void *s1, const void *s2, size_t n);
-// ft_strnstr
-// ft_atoi
-// ft_calloc
-// ft_strdup
+char	*ft_strnstr(const char *s, const char *to_find, size_t n);
+int	ft_atoi(const char *str);
+void	*ft_calloc(size_t nmemb, size_t size);
+char	*ft_strdup(const char *s);
 
 #endif
 

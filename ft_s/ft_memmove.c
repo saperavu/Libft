@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:49:45 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 16:53:37 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/08 14:56:29 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	return (dest);
 }
 
-void print_bytes(char *buf, int len)
+/* void print_bytes(char *buf, int len)
 {
 	int i = 0;
 	while (i < len)
@@ -65,4 +65,4 @@ int	main(void)
 	printf("Original function: %s\n", dest2);
 	print_bytes(dest2, 5);
 	return(0);
-}
+} */
