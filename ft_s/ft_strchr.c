@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 16:32:53 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 17:47:27 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/12 16:03:06 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,7 @@ char	*ft_strchr(const char *s, int c)
 	str = (char *)s;
 	while (str[i])
 	{
+		// if str[i] == (char)c;
 		if (str[i] == c)
 			return (str + i);
 		else
