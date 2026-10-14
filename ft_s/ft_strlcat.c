@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 17:50:07 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 17:38:17 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/14 17:55:15 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,24 +16,49 @@
 
 size_t	ft_strlcat(char *dest, const char *src, size_t n)
 {
-	size_t	i;
-	size_t	j;
 	size_t				dest_len;
 	size_t				src_len;
+	size_t	i;
+	size_t	j;
 
-	i = 0;
-	j = 0;
 	dest_len = ft_strlen(dest);
 	src_len = ft_strlen(src);
-	while (j < n)
-	{
-		dest[i] = src[j];
-		i++;
-		j++;
+	i = dest_len;
+	j = 0;
+	if (n > dest_len)
+	{	
+		while (dest_len + j < n - 1 && src[j])
+		{
+			dest[i] = src[j];
+			i++;
+			j++;
+		}
+		dest[i] = '\0';
+		return (dest_len + src_len);
 	}
-	dest[i] = '\0';
-	return (dest_len + src_len);
+	else 
+		return (n + src_len);
 }
+
+// int main(void)
+// {
+// 	char dest[30]; memset(dest, 0, 30);
+// 	char * src = (char *)"AAAAAAAAA";
+// 	dest[0] = 'B';
+	
+// 	printf("Test 1:\n");
+// 	size_t res = ft_strlcat(dest, src, 0);
+// 	printf("check: %d\n", res == strlen(src) && !strcmp(dest, "B"));
+// 	printf("destination: %s\n", dest);
+// 	printf("length: %zu\n", res);
+
+// 	printf("\nTest 2:\n");
+// 	dest[0] = 'B';
+// 	res = strlcat(dest, src, 1);
+// 	printf("check: %d\n", res == 10 && !strcmp(dest, "B"));
+// 	printf("destination: %s\n", dest);
+// 	printf("length: %zu\n", res);
+// }
 
 // void print_bytes(char *title, char *buf, int len)
 // {
@@ -83,3 +108,4 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 
 //     return(0);
 // }
+

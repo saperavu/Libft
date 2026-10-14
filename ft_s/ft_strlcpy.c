@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 13:57:27 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/14 16:00:23 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 			dest[i] = src[i];
 			i++;
 		}
-		dest[n] = '\0';
+		dest[i] = '\0';
 	}
 	len = ft_strlen(src);
 	return (len);
@@ -60,7 +60,7 @@ void test(int size)
           );
 	print_bytes(dest, 19);
 }
-
+/* 
 int	main(void)
 {
     test(19);
@@ -74,4 +74,4 @@ int	main(void)
 	printf("Libft Tester #4.2:%d\n", !strcmp(src, dest));
 	printf("Libft Tester #4.3:%d\n", !strcmp(src, dest) && dest[strlen(src) + 1] == 'A');
     return(0);
-}
+} */

@@ -6,14 +6,13 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 13:32:36 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 13:40:24 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/14 15:53:49 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 #include <string.h>
-#include <limits.h>
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
