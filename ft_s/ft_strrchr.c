@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 16:54:46 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 17:54:40 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/14 12:44:41 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,29 +16,32 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	int	i;
-	int	n;
-	char *str;
-	
+	int		i;
+	int		n;
+	char	*str;
+
 	i = 0;
-	n = 0;
+	n = -9999;
 	str = (char *)s;
+	if (c == 0)
+		return (str + ft_strlen(str));
 	while (str[i])
 	{
-		if (str[i] == c)
+		if (str[i] == (char )c)
 			n = i;
 		i++;
 	}
-	if (n != 0)
+	if (n >= 0)
 		return (str + n);
-	else
-		return (NULL);
+	return (NULL);
 }
 
 /* int	main(void)
 {
-	char *s = "";
-	printf("My func: %s\n", ft_strrchr(s, 'n'));
-	printf("Original func: %s\n", ft_strrchr(s, 'n'));
+	char s[] = "tripouille";
+	// char s2[] = "ltripouiel";
+	// char s3[] = "";
+	printf("My func: %s\n",ft_strrchr(s, 'z'));
+	printf("Original func: %s\n", strrchr(s, 'z'));
 	return (0);
 } */

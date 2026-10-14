@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/08 15:53:16 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/13 12:34:49 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/13 12:37:06 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,11 +31,11 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	return (s_buff);
 }
 
-// int main(void)
-// {
-// 	char *s1 = NULL;
-// 	char *s2 = NULL;
+/* int main(void)
+{
+	char *s1 = NULL;
+	char *s2 = NULL;
 
-// 	printf("%s + %s:\n%s\n", s1, s2, ft_strjoin(s1, s2));
-// 	return(0);
-// }
+	printf("%s + %s:\n%s\n", s1, s2, ft_strjoin(s1, s2));
+	return(0);
+} */

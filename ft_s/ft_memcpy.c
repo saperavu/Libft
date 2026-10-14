@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:39:23 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 16:51:18 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/13 11:25:11 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,14 +45,14 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 // int	main(void)
 // {
 // 	char dest[50] = "123456789";
-// 	char src[50] = "!\0flyaway"; 
+// 	char src[50] = "!flyaway0000000"; 
 // 	char dest2[50] = "123456789";
-// 	char src2[50] = "!\0flyaway";
-// 	ft_memcpy(dest, src, 6);
-// 	memcpy(dest2, src2, 6);
+// 	char src2[50] = "!flyaway0000000";
+// 	ft_memcpy(dest, src, 15);
+// 	memcpy(dest2, src2, 15);
 // 	printf("My function: %s\n", dest);
-// 	print_bytes(dest, 10);
+// 	print_bytes(dest, 16);
 // 	printf("Original function: %s\n", dest2);
-// 	print_bytes(dest2, 10);
+// 	print_bytes(dest2, 16);
 // 	return(0);
 // }

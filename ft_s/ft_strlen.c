@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/09/30 17:19:24 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 15:28:29 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/13 17:22:28 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 
 size_t	ft_strlen(const char *str)
 {
-	unsigned long	i;
+	size_t	i;
 
 	i = 0;
 	while (str[i])
