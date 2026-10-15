@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 15:09:30 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/13 12:43:51 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/15 15:57:05 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,8 @@
 
 # include <stddef.h>
 # include <stdlib.h>
-
+# include <limits.h>
+# include <stdint.h>
 int	ft_isalpha(int c);
 int	ft_isdigit(int c);
 int	ft_isalnum(int c);
