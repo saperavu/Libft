@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/08 15:30:00 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/09 12:29:19 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/16 11:50:45 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		if (n > len)
 			n = len;
 	}
-	ptr = malloc(len + 1);
+	ptr = malloc(n + 1);
 	if (!ptr)
 		return (NULL);
 	if (n)

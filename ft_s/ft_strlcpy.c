@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 16:00:23 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/16 14:54:32 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,44 +34,44 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 	return (len);
 }
 
-void print_bytes(char *buf, int len)
-{
-	int i = 0;
-	while (i < len)
-	{
-		printf("%d ", buf[i]);
-		i++;
-	}
-	printf("\n");
-}
+// void print_bytes(char *buf, int len)
+// {
+// 	int i = 0;
+// 	while (i < len)
+// 	{
+// 		printf("%d ", buf[i]);
+// 		i++;
+// 	}
+// 	printf("\n");
+// }
 
-void test(int size)
-{
-    char source[] = "0123456789abcdefgh";
-    char dest[19] = "pppppppppppppppppp";
-    int r;
+// void test(int size)
+// {
+//     char source[] = "0123456789abcdefgh";
+//     char dest[19] = "pppppppppppppppppp";
+//     int r;
 
-    r = ft_strlcpy(dest, source, size);
+//     r = ft_strlcpy(dest, source, size);
 
-    printf("Copied '%s' into '%s', length %d\n",
-            source,
-            dest,
-            r
-          );
-	print_bytes(dest, 19);
-}
-/* 
-int	main(void)
-{
-    test(19);
-    test(10);
-    test(1);
-	test(0);
+//     printf("Copied '%s' into '%s', length %d\n",
+//             source,
+//             dest,
+//             r
+//           );
+// 	print_bytes(dest, 19);
+// }
 
-	char src[] = "coucou";
-	char dest[10]; ft_memset(dest, 'A', 10);
-	printf("Libft Tester #4.1:%d\n", ft_strlcpy(dest, src, -1) == strlen(src));
-	printf("Libft Tester #4.2:%d\n", !strcmp(src, dest));
-	printf("Libft Tester #4.3:%d\n", !strcmp(src, dest) && dest[strlen(src) + 1] == 'A');
-    return(0);
-} */
+// int	main(void)
+// {
+//     test(19);
+//     test(10);
+//     test(1);
+// 	test(0);
+
+// 	char src[] = "coucou";
+// 	char dest[10]; ft_memset(dest, 'A', 10);
+// 	printf("Libft Tester #4.1:%d\n", ft_strlcpy(dest, src, -1) == strlen(src));
+// 	printf("Libft Tester #4.2:%d\n", !strcmp(src, dest));
+// 	printf("Libft Tester #4.3:%d\n", !strcmp(src, dest) && dest[strlen(src) + 1] == 'A');
+//     return(0);
+// } 
