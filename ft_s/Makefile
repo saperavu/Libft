@@ -6,7 +6,7 @@
 #    By: dakuznet <dakuznet@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2026/10/12 13:32:31 by dakuznet      #+#    #+#                  #
-#    Updated: 2026/10/16 11:58:09 by dakuznet      ########   odam.nl          #
+#    Updated: 2026/10/19 14:50:22 by dakuznet      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,7 +38,8 @@ SRCS =	ft_atoi.c \
 		ft_strdup.c \
 		ft_strncmp.c \
 		ft_toupper.c \
-		ft_strtrim.c
+		ft_strtrim.c \
+		ft_split.c
 OBJS = $(SRCS:%.c=%.o)
 
 all: $(NAME)
