@@ -6,27 +6,33 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/16 12:04:36 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/19 15:12:26 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/20 11:38:40 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-size_t ft_countwords(char const *s, char c)
+int ft_word_count(char const *s, char c)
 {
-	int i;
-	int count;
+    int i;
+    int count;
 
-	i = 0;
-	count = 1;
-	while (s[i])
-	{
-		if (s[i] == c)
-			count++;
-		i++;
-	}
-	return (count);
+    if (!s)
+      return (0);
+    i = 0;
+    count = 0;
+    while (s[i])
+    {
+        if (s[i] != c)
+        {
+            count++;
+            while (s[i] && s[i] != c)
+                i++;
+        }
+        i++;
+    }
+    return (count);
 }
 
 /* char **ft_split(char const *s, char c)
@@ -68,28 +74,33 @@ size_t ft_countwords(char const *s, char c)
 char **ft_split(char const *s, char c)
 {
     size_t i = 0;
-    int start = 0;
     int n = 0;
     char **arr;
 
-    arr = (char **)malloc((ft_countwords(s, c) + 1) * sizeof(char *));
+    arr = (char **)malloc((ft_word_count(s, c) + 1) * sizeof(char *));
     if (!arr)
         return (NULL);
-    while (i < ft_countwords(s, c))
+        
+    while (s[n])
     {
-    if (s[n] == c || s[n] == '\0')
-    {
-        arr[i] = ft_substr(s, start, n - start);
-		if (arr[i] == NULL)
+        if (s[n] != c)
         {
-            free(arr[--i]);
-            return (NULL);
+            int j = n;
+            while (s[n] && s[n] != c)
+                n++;
+            arr[i] = ft_substr(s, j, n - j);
+            if (arr[i] == NULL)
+                {
+                    while (i >= 0)
+                    {
+                        free(arr[i]);
+                        i--;
+                    }
+                    free(arr);
+                    return(NULL);
+                }
+            i++;
         }
-        start = n + 1;
-        n++;
-        i++;
-    }
-    else
         n++;
     }
 	arr[i] = NULL;
