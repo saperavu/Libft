@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/16 12:04:36 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/20 11:38:40 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/20 14:57:01 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,52 +35,25 @@ int ft_word_count(char const *s, char c)
     return (count);
 }
 
-/* char **ft_split(char const *s, char c)
+void    ft_arr_free(char **arr, size_t steps)
 {
-    int    i;
-    int j;
-    int n;
-	size_t count = 0;
-    char **arr;
-    
-    i = 0;
-	j = 1;
-    n = 0;
-    str = (char *)s;
-    printf("%zu\n", ft_countwords(s, c));
-    arr = malloc((ft_countwords(s, c) + 1) * sizeof(*arr));
-    while (count <= ft_countwords(s, c))
+    while (steps >= 0)
     {
-        if (s[n] == c || s[n] == '\0')
-		{
-            arr[i] = ft_substr(s, start, len);
-            printf("%s\n", arr[i]);
-            str = str + j;
-            n++;
-            i++;
-            j = 1;
-			count++;
-        }
-		else
-		{
-			n++;
-			j++;
-		}
+        free(arr[steps]);
+        steps--;
     }
-    return (arr);
+    free(arr);
 }
- */
 
 char **ft_split(char const *s, char c)
 {
     size_t i = 0;
-    int n = 0;
+    size_t n = 0;
     char **arr;
 
     arr = (char **)malloc((ft_word_count(s, c) + 1) * sizeof(char *));
     if (!arr)
         return (NULL);
-        
     while (s[n])
     {
         if (s[n] != c)
@@ -91,12 +64,7 @@ char **ft_split(char const *s, char c)
             arr[i] = ft_substr(s, j, n - j);
             if (arr[i] == NULL)
                 {
-                    while (i >= 0)
-                    {
-                        free(arr[i]);
-                        i--;
-                    }
-                    free(arr);
+                    ft_arr_free(arr, i);
                     return(NULL);
                 }
             i++;
