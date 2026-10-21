@@ -6,14 +6,14 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/16 12:04:36 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/20 19:20:36 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:10:10 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-int	ft_word_count(char const *s, char c)
+static int	ft_word_count(char const *s, char c)
 {
 	int	i;
 	int	count;
@@ -36,7 +36,7 @@ int	ft_word_count(char const *s, char c)
 	return (count);
 }
 
-void	ft_arr_free(char **arr, size_t steps)
+static void	*ft_arr_free(char **arr, size_t steps)
 {
 	while (steps)
 	{
@@ -44,9 +44,10 @@ void	ft_arr_free(char **arr, size_t steps)
 		free(arr[steps]);
 	}
 	free(arr);
+	return (NULL);
 }
 
-char	*ft_add_word(char const *s, char c, size_t n)
+static char	*ft_add_word(char const *s, char c, size_t n)
 {
 	size_t	j;
 	char	*arr;
@@ -67,18 +68,16 @@ char	**ft_split(char const *s, char c)
 	i = 0;
 	n = 0;
 	arr = (char **)malloc((ft_word_count(s, c) + 1) * sizeof(char *));
+	if (!arr)
+		return (NULL);
 	while (s[n])
 	{
 		if (s[n] != c)
 		{
 			arr[i] = ft_add_word(s, c, n);
 			if (arr[i] == NULL)
-			{
-				ft_arr_free(arr, i);
-				return (NULL);
-			}
-			n = n + ft_strlen(arr[i]);
-			i++;
+				return (ft_arr_free(arr, i));
+			n = n + ft_strlen(arr[i++]);
 		}
 		else
 			n++;
