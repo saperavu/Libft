@@ -6,29 +6,13 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/08 15:30:00 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/16 11:50:45 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 17:02:41 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 #include <stdint.h>
-/* char	*ft_substr(char const *s, unsigned int start, size_t len)
-{
-	char	*ptr;
-	size_t	i;
-
-	ptr = malloc(len + 1);
-	ft_bzero(ptr, len+1);
-	i = 0;
-	while (s[start + i] || i <= len)
-	{
-		ptr[i] = s[start + i];
-		i++;
-	}
-	ptr[i] = '\0';
-	return (ptr);
-} */
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {

@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 15:59:16 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/07 18:20:36 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:58:43 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,9 @@
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	unsigned int	i;
-	const unsigned char			*s1_cast;
-	const unsigned char			*s2_cast;
+	unsigned int		i;
+	const unsigned char	*s1_cast;
+	const unsigned char	*s2_cast;
 
 	i = 0;
 	s1_cast = s1;

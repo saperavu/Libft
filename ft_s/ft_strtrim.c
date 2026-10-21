@@ -6,14 +6,14 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/13 12:43:00 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 11:38:36 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 17:02:25 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-int	ft_ismember(const char *str, char c)
+static int	ft_ismember(const char *str, char c)
 {
 	int	i;
 

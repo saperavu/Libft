@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:49:45 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/08 14:56:29 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:55:38 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	char			*cast_dest;
-	const char			*cast_src;
+	const char		*cast_src;
 	unsigned int	i;
 
 	cast_dest = dest;

@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 13:49:24 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/15 16:49:25 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:58:12 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ char	*ft_strnstr(const char *s, const char *to_find, size_t n)
 	char	*str;
 	size_t	i;
 	size_t	j;
-	
+
 	str = (char *)s;
 	i = 0;
 	if (to_find[0] == '\0')

@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/02 17:24:54 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/16 14:54:32 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:56:02 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,8 +70,10 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t n)
 
 // 	char src[] = "coucou";
 // 	char dest[10]; ft_memset(dest, 'A', 10);
-// 	printf("Libft Tester #4.1:%d\n", ft_strlcpy(dest, src, -1) == strlen(src));
+// 	printf("Libft Tester #4.1:%d\n", 
+//ft_strlcpy(dest, src, -1) == strlen(src));
 // 	printf("Libft Tester #4.2:%d\n", !strcmp(src, dest));
-// 	printf("Libft Tester #4.3:%d\n", !strcmp(src, dest) && dest[strlen(src) + 1] == 'A');
+// 	printf("Libft Tester #4.3:%d\n", 
+//!strcmp(src, dest) && dest[strlen(src) + 1] == 'A');
 //     return(0);
 // } 

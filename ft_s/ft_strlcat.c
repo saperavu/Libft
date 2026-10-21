@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 17:50:07 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 17:55:15 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 16:57:16 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,8 @@
 
 size_t	ft_strlcat(char *dest, const char *src, size_t n)
 {
-	size_t				dest_len;
-	size_t				src_len;
+	size_t	dest_len;
+	size_t	src_len;
 	size_t	i;
 	size_t	j;
 
@@ -26,7 +26,7 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 	i = dest_len;
 	j = 0;
 	if (n > dest_len)
-	{	
+	{
 		while (dest_len + j < n - 1 && src[j])
 		{
 			dest[i] = src[j];
@@ -36,7 +36,7 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 		dest[i] = '\0';
 		return (dest_len + src_len);
 	}
-	else 
+	else
 		return (n + src_len);
 }
 
@@ -45,7 +45,7 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 // 	char dest[30]; memset(dest, 0, 30);
 // 	char * src = (char *)"AAAAAAAAA";
 // 	dest[0] = 'B';
-	
+
 // 	printf("Test 1:\n");
 // 	size_t res = ft_strlcat(dest, src, 0);
 // 	printf("check: %d\n", res == strlen(src) && !strcmp(dest, "B"));
@@ -108,4 +108,3 @@ size_t	ft_strlcat(char *dest, const char *src, size_t n)
 
 //     return(0);
 // }
-

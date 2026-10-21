@@ -6,14 +6,14 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/21 12:22:22 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/21 13:22:27 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/21 17:01:06 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-size_t	ft_charnum(int n)
+static size_t	ft_charnum(int n)
 {
 	size_t	count;
 
