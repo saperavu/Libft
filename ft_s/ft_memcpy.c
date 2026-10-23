@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:39:23 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/21 16:55:26 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 16:10:48 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,8 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	const char		*cast_src;
 	unsigned int	i;
 
+	if (!dest && !src)
+		return (NULL);
 	cast_dest = dest;
 	cast_src = src;
 	i = 0;

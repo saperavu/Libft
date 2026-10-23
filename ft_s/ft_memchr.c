@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 14:05:15 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 12:03:00 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 16:12:30 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,22 +23,27 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	str_cast = s;
 	while (i < n)
 	{
-		if (str_cast[i] == (char )c)
-			return ((void *)str_cast + i);
+		if (str_cast[i] == (unsigned char )c)
+			return ((void *)(str_cast + i));
 		i++;
 	}
 	return (NULL);
 }
 
-/* int	main(void)
-{
-	char *s = "abcd!fui";
-	char c = '!';
-	int	n = 5;
+// int	main(void)
+// {
+// 	// char *s = "abcd!fui";
+// 	// char c = '!';
+// 	// int	n = 5;
 
-	printf("My function: %s\n", (char *)ft_memchr(s, c, n));
-	printf("Original function: %s\n", (char *)memchr(s, c, n));
+// 	// printf("My function: %s\n", (char *)ft_memchr(s, c, n));
+// 	// printf("Original function: %s\n", (char *)memchr(s, c, n));
 
-	return(0);
-}
- */
+// 	char *src = "/|\x12\xff\x09\x42\2002\42|\\";
+//     int size = 10;
+ 
+	
+//     printf("Original function: %s\n", (char *)memchr(src, '\200', size));
+// 	printf("My function: %s\n", (char *)ft_memchr(src, '\200', size));          
+// 	return(0);
+// }

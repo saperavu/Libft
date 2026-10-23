@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/07 13:24:27 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/21 17:01:50 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 15:54:35 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +33,8 @@ char	*ft_strdup(const char *s)
 	char	*dest;
 
 	dest = malloc(ft_strlen(s) + 1);
+	if (!dest)
+		return (NULL);
 	ft_strcpy(dest, s);
 	return (dest);
 }

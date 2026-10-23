@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/05 16:32:53 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/14 12:18:45 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 15:52:02 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_strchr(const char *s, int c)
 
 	i = 0;
 	str = (char *)s;
-	if (c == 0)
+	if ((char )c == 0)
 		return (str + ft_strlen(str));
 	while (str[i])
 	{
@@ -33,10 +33,13 @@ char	*ft_strchr(const char *s, int c)
 	return (NULL);
 }
 
-/* int	main(void)
-{
-	char s[] = "tripouille";
-	printf("My func: %s\n", ft_strchr(s, 0));
-	printf("Original func: %s\n", strchr(s, 0));
-	return (0);
-} */
+// int	main(void)
+// {
+// 	// char s[] = "tripouille";
+// 	// printf("My func: %s\n", ft_strchr(s, 0));
+// 	// printf("Original func: %s\n", strchr(s, 0));
+
+// 	printf("My func: %s\n", ft_strchr("teste", 1024));
+// 	printf("Original func: %s\n", strchr("teste", 1024));
+// 	return (0);
+// }
