@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/23 14:02:38 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/23 14:17:40 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 16:57:56 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,9 @@
 void	ft_lstclear(t_list **lst, void (*del)(void*))
 {
 	t_list	*next_lst;
+
 	if (!lst)
-	return ;
+		return ;
 	while (*lst)
 	{
 		next_lst = (*lst)->next;

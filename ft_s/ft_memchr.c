@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/06 14:05:15 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/23 16:12:30 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 16:52:21 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,8 +41,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 
 // 	char *src = "/|\x12\xff\x09\x42\2002\42|\\";
 //     int size = 10;
- 
-	
+
 //     printf("Original function: %s\n", (char *)memchr(src, '\200', size));
 // 	printf("My function: %s\n", (char *)ft_memchr(src, '\200', size));          
 // 	return(0);

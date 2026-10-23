@@ -6,7 +6,7 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/01 17:49:45 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/23 16:11:13 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 16:49:26 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,11 +35,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	else
 	{
-		while (n > i)
-		{
-			n--;
+		while (n--)
 			cast_dest[n] = cast_src[n];
-		}
 	}
 	return (dest);
 }

@@ -6,13 +6,13 @@
 /*   By: dakuznet <dakuznet@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/10/23 14:24:08 by dakuznet      #+#    #+#                 */
-/*   Updated: 2026/10/23 15:13:34 by dakuznet      ########   odam.nl         */
+/*   Updated: 2026/10/23 17:00:49 by dakuznet      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new_lst;
 	t_list	*new_node;
